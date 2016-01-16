@@ -133,4 +133,5 @@ If you commit changes to the submodule locally and don’t push those changes to
 ## Links
 
 [Original Article](http://brendancleary.com/2013/03/08/including-a-github-wiki-in-a-repository-as-a-submodule/)
+
 [Git-Tools-Submodules](http://git-scm.com/book/en/Git-Tools-Submodules)
